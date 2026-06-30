@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 680" role="img" aria-labelledby="title desc">
+  <title id="title">Cristian portrait placeholder</title>
+  <desc id="desc">Warm pine and workshop-white placeholder for the future portrait photograph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F0E8"/>
+      <stop offset="0.55" stop-color="#D4A574" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#A0522D" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="grain" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 10 C 12 0, 28 20, 42 8" fill="none" stroke="#6B4226" stroke-opacity="0.12" stroke-width="1"/>
+      <path d="M0 31 C 14 22, 30 38, 42 27" fill="none" stroke="#6B4226" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="504" height="680" fill="url(#bg)"/>
+  <rect width="504" height="680" fill="url(#grain)"/>
+  <circle cx="252" cy="238" r="84" fill="#6B4226" fill-opacity="0.16"/>
+  <path d="M130 562c18-121 72-184 122-184s104 63 122 184" fill="#6B4226" fill-opacity="0.14"/>
+  <path d="M126 104h252M126 576h252" stroke="#6B4226" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="252" y="622" text-anchor="middle" fill="#6B4226" fill-opacity="0.55" font-family="JetBrains Mono, monospace" font-size="15" letter-spacing="4">PORTRET</text>
+</svg>

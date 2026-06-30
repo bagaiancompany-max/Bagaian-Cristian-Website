@@ -1,0 +1,99 @@
+.flow-menu-root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.flow-menu {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.flow-menu__item {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  border-top: 1px solid;
+}
+
+.flow-menu__item:first-child {
+  border-top: none;
+}
+
+.flow-menu__item-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+  text-transform: none;
+  text-decoration: none;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: clamp(2rem, 5.2vh, 3.4rem);
+  letter-spacing: -0.015em;
+  transition: letter-spacing .25s ease;
+}
+
+.flow-menu__item-link:hover {
+  letter-spacing: -0.005em;
+}
+
+.flow-marquee {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  transform: translate3d(0, 101%, 0);
+}
+
+.flow-marquee__inner-wrap {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.flow-marquee__inner {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 100%;
+  width: fit-content;
+  will-change: transform;
+}
+
+.flow-marquee__part {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.flow-marquee span {
+  white-space: nowrap;
+  text-transform: none;
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-style: italic;
+  font-size: clamp(1.8rem, 4.6vh, 3rem);
+  line-height: 1;
+  padding: 0 1vw;
+}
+
+.flow-marquee__img {
+  width: 186px;
+  height: 64px;
+  margin: 1.3em 1.8vw;
+  border-radius: 4px;
+  background-size: cover;
+  background-position: 50% 50%;
+  box-shadow: inset 0 0 0 1px rgba(107, 66, 38, 0.12);
+}

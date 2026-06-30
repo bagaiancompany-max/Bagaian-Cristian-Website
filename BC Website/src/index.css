@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+:root {
+  --workshop-white: #f5f0e8;
+  --raw-pine: #d4a574;
+  --aged-oak: #6b4226;
+  --terracotta: #a0522d;
+  --forest-shadow: #3d5a3d;
+  --charcoal: #2c2420;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--workshop-white);
+  color: var(--charcoal);
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--workshop-white);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+#root {
+  min-height: 100vh;
+  isolation: isolate;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(212, 165, 116, 0.55);
+  color: var(--aged-oak);
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-measure {
+  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+.wood-grain-overlay,
+.placeholder-grain,
+.dark-wood-grain {
+  pointer-events: none;
+}
+
+.wood-grain-overlay {
+  background-image:
+    radial-gradient(circle at 18% 24%, rgba(107, 66, 38, 0.8) 0 1px, transparent 1px),
+    radial-gradient(circle at 72% 58%, rgba(160, 82, 45, 0.7) 0 1px, transparent 1px),
+    repeating-linear-gradient(
+      8deg,
+      rgba(107, 66, 38, 0.58) 0,
+      rgba(107, 66, 38, 0.58) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+  background-size: 180px 180px, 240px 240px, 100% 100%;
+  mix-blend-mode: multiply;
+  opacity: 0.03;
+}
+
+.placeholder-grain {
+  background-image:
+    linear-gradient(120deg, rgba(245, 240, 232, 0.34), transparent 45%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(107, 66, 38, 0.12) 0,
+      rgba(107, 66, 38, 0.12) 1px,
+      transparent 1px,
+      transparent 18px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(107, 66, 38, 0.08) 0,
+      rgba(107, 66, 38, 0.08) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+.dark-wood-grain {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(212, 165, 116, 0.2) 0 1px, transparent 1px),
+    repeating-linear-gradient(
+      7deg,
+      rgba(212, 165, 116, 0.1) 0,
+      rgba(212, 165, 116, 0.1) 1px,
+      transparent 1px,
+      transparent 24px
+    );
+  opacity: 0.28;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}
